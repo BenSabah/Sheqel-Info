@@ -6,14 +6,24 @@
 /* Base */
 body {
     background-image: url("site_images/background.jpg");
+    font-family: "Trebuchet MS", serif;
 }
 
 img {
     border: 0;
 }
 
+p {
+    margin-block: 0;
+}
+
 table {
     border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #c0c0c0;
+    padding: 5px;
 }
 
 /* Index Page */
@@ -33,6 +43,11 @@ table {
 
 [data-page="index"] table {
     width: 100%;
+}
+
+[data-page="index"] td {
+    border: 0;
+    padding: 0;
 }
 
 [data-page="index"] .container {
@@ -58,10 +73,6 @@ table {
 
 .font-times {
     font-family: "Times New Roman", serif;
-}
-
-.font-treb {
-    font-family: "Trebuchet MS", serif;
 }
 
 /* Typography: Size Scale */
@@ -205,8 +216,8 @@ table {
     margin-bottom: 0;
 }
 
-.p-5 {
-    padding: 5px;
+.p-0 {
+    padding: 0;
 }
 
 .p-cell-tight {
@@ -282,10 +293,6 @@ table {
 /* Borders */
 .b-0 {
     border: 0;
-}
-
-.b-cell {
-    border: 1px solid #c0c0c0;
 }
 
 .b-dark {
